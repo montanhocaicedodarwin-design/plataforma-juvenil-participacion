@@ -5,5 +5,19 @@
     "rol": "candidato",
     "propuesta": "mejoramiento del parque de diversiones",
     "estado": "Perfil de práctica académica"
+  },
+  {
+    "id": 1780028835745,
+    "nombre": "Rimio",
+    "rol": "candidato",
+    "propuesta": "planeación del construcción del aeropuerto municipal",
+    "estado": "Perfil de práctica académica"
+  },
+  {
+    "id": 1780028905987,
+    "nombre": "polioni",
+    "rol": "candidato",
+    "propuesta": "restauración de siembra de productos agrícolas",
+    "estado": "Perfil de práctica académica"
   }
 ]
