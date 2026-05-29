@@ -1,5 +1,17 @@
 # Plataforma Juvenil de Participación
 
+## Identidad del proyecto
+
+Nombre del estudiante:
+Darwin montaño caicedo
+
+Nombre de la plataforma:
+Plataforma Juvenil de Participación
+
+## Propósito:
+Aprender cómo la tecnología puede apoyar ejercicios pedagógicos de participación juvenil,
+transparencia y trazabilidad.
+
 Este repositorio será utilizado para construir progresivamente un proyecto pedagógico sobre participación juvenil, transparencia, control ciudadano y tecnología.
 
 ## Advertencia
@@ -10,6 +22,18 @@ No corresponde a una elección real.
 No debe recolectar datos personales reales.
 No debe usarse para campañas reales.
 No debe utilizarse para señalar personas, organizaciones o entidades.
+
+## Reglas de cuidado
+
+- No usar datos reales.
+- No usar cédulas.
+- No usar información sensible.
+- No usar nombres de candidatos reales.
+- No presentar resultados como oficiales.
+
+## Importancia de Git
+
+Git permite registrar los cambios del proyecto y revisar qué se modificó en cada momento.
 
 ## Herramientas
 
