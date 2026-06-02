@@ -44,11 +44,10 @@
   </main>
 
   <script>
-    const WEBHOOK_N8N = "URL_DEL_WEBHOOK_N8N";
+    const WEBHOOK_N8N = "https://darwin1927.app.n8n.cloud/webhook-test/Alerta-pedagógica";
 
     const btnEnviarAlerta = document.getElementById("btnEnviarAlerta");
     const mensajeAlerta = document.getElementById("mensajeAlerta");
-
     btnEnviarAlerta.addEventListener("click", async function () {
       const tipo = document.getElementById("tipoAlerta").value;
       const descripcion = document.getElementById("descripcionAlerta").value.trim();
